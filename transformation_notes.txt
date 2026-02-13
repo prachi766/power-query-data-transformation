@@ -1,0 +1,5 @@
+Data was cleaned and transformed using Google Sheets.
+Unnecessary columns were removed and headers standardized.
+Missing values in categorical columns were replaced with "Unknown".
+An Experience Band column was created using conditional logic.
+Charts were generated to visualize employee distribution.
